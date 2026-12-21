@@ -27,7 +27,8 @@ one click installs it and Chat Bridge restarts with your settings and history ke
 - Translates both ways in any language, and detects each message's language on its own.
 - Works with Discord (app or browser). To use another chat window, pick it with the ⌖ button.
 - Shows a preview before sending, with casual / neutral / polite tone.
-- Keeps a history for each chat, or uses Sandbox mode, which saves nothing.
+- Lets you write in the panel and sends the translation to the chat for you.
+- Keeps a history for each chat, or uses Sandbox mode, which keeps nothing.
 - Has a phrasebook, a dictionary, slang explained on hover, and themes.
 
 ### Requirements
