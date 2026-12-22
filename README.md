@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media/icon.png" width="88" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/icon-dark.png"><img src="media/icon-light.png" width="96" alt="Chat Bridge icon"></picture>
 
 # Chat Bridge
 
@@ -8,11 +8,12 @@
 
 The universal chat translator for Windows. Everyone writes in their own language,<br>and everyone reads in theirs, in the chat apps you already use.
 
-[**Download for Windows**](https://github.com/Dynamistic/chat-bridge-releases/releases/latest/download/ChatBridge-setup.exe)
-&nbsp;·&nbsp; [What's new](https://github.com/Dynamistic/chat-bridge-releases/releases/latest)
+<a href="https://github.com/Dynamistic/chat-bridge-releases/releases/latest/download/ChatBridge-setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="media/download-dark.png"><img src="media/download-light.png" height="50" alt="Download for Windows"></picture></a>
+
+[What's new](https://github.com/Dynamistic/chat-bridge-releases/releases/latest)
 &nbsp;·&nbsp; [Questions](#questions)
 
-<img src="media/overview.png" width="880" alt="Three views of the Chat Bridge panel: a group chat in Chinese, German, Norwegian and Arabic shown in English; a preview that warns the word not was lost; and a short summary of missed messages">
+<picture><source media="(prefers-color-scheme: dark)" srcset="media/overview-dark.png"><img src="media/overview-light.png" width="880" alt="Three views of the Chat Bridge panel: a group chat in Chinese, German, Norwegian and Arabic shown in English; a preview that warns the word not was lost; and a short summary of missed messages"></picture>
 
 </div>
 
@@ -48,11 +49,15 @@ language. You answer the way you always do, and it is sent in theirs.
 
 ## Make it yours
 
-<div align="center"><img src="media/settings.png" width="760" alt="The Translation page of the settings, with a choice of translators"></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="media/settings-dark.png"><img src="media/settings-light.png" width="760" alt="The Translation page of the settings: Google Translate and Gemini working together"></picture></div>
 
 Choose who translates: **Google Translate** works right away without an account. Add your own key for **Gemini**,
-**Microsoft Translator** or **DeepL**, or use an AI model that runs on your own computer. Pick from many colour themes,
-fonts and sizes, light or dark, and set every shortcut.
+**Microsoft Translator** or **DeepL**, or use an AI model that runs on your own computer. Set your own fonts,
+sizes and shortcuts.
+
+**18 colour themes, each light and dark**, or following Windows. The icon in the tray and on the taskbar changes with them:
+
+<div align="center"><img src="media/themes.png" width="640" alt="The Chat Bridge icon in the colours of all 18 themes"></div>
 
 ## Install
 
