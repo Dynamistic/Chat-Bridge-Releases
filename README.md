@@ -34,7 +34,7 @@ language. You answer the way you always do, and it is sent in theirs.
 | **Meaning check** | A lost "not", another number, a question that became a statement: you're warned first. |
 | **Tone** | Casual, neutral or polite, or matched to the way you write. |
 | **People** | Note a nickname, he or she, and anything a translator should know. Their local time shows beside the chat. |
-| **Slang** | Everyday abbreviations and internet slang are explained when you point at a message. |
+| **Slang** | More than 1,000 abbreviations and slang words in ten languages, explained when you point at a message. |
 
 ## Keep up
 
@@ -44,7 +44,7 @@ language. You answer the way you always do, and it is sent in theirs.
 | **Catch me up** | Back after a while? A few lines tell you what was said and what is waiting for your answer. |
 | **Pictures** | Draw a box around a photo, menu, sign or meme on your screen and read it in your language. |
 | **Listen** | Hear any message spoken aloud, at normal speed or slowly. |
-| **Phrasebook and dictionary** | Keep the phrases you send often and the words you want to remember. |
+| **Phrasebook and dictionary** | Over 100 ready-made phrases to start with. Keep the ones you send often and the words you want to remember. |
 
 ## Make it yours
 
