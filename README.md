@@ -57,7 +57,7 @@ sizes and shortcuts.
 
 Pick a **Scrapbook** look, with paper, ink, hand lettering, and clips, pins and tape, or a plain **Modern** one.
 
-**18 colour themes, each light and dark**, or following Windows. The icon in the tray and on the taskbar changes with them:
+**28 colour themes, each light and dark**, or following Windows. The icon in the tray and on the taskbar changes with them:
 
 <div align="center"><img src="media/themes.webp" width="640" alt="The Chat Bridge icon in the colours of all 18 themes"></div>
 
