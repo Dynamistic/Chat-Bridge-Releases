@@ -59,7 +59,7 @@ Pick a **Scrapbook** look, with paper, ink, hand lettering, and clips, pins and 
 
 **28 colour themes, each light and dark**, or following Windows. The icon in the tray and on the taskbar changes with them:
 
-<div align="center"><img src="media/themes.webp" width="640" alt="The Chat Bridge icon in the colours of all 18 themes"></div>
+<div align="center"><img src="media/themes.webp" width="640" alt="The Chat Bridge icon in the colours of all 28 themes"></div>
 
 ## Install
 
@@ -88,7 +88,7 @@ messages can be translated without sending them anywhere.
 ## Questions
 
 <details><summary><b>Does the other person need Chat Bridge?</b></summary><br>No. They see ordinary messages, written in their language.</details>
-<details><summary><b>Does it cost anything?</b></summary><br>Google Translate needs no key. Gemini and DeepL offer free keys with daily or monthly limits, which Chat Bridge keeps track of where it can.</details>
+<details><summary><b>Does it cost anything?</b></summary><br>Google Translate needs no key. Gemini, Microsoft Translator and DeepL have free plans with daily or monthly limits, which Chat Bridge keeps track of where it can.</details>
 <details><summary><b>How good are the translations?</b></summary><br>As good as the translator you choose. The preview, the "reads as" line and the meaning check help you catch mistakes, but no translator is perfect: for anything important, check with someone who speaks the language.</details>
 <details><summary><b>How do I use it with an app other than Discord?</b></summary><br>Press the ⌖ button, point at the messages and click. Drag the edges of the box if you want to fine-tune it, then press <b>Use this area</b>.</details>
 <details><summary><b>Is there a version for phones or Mac?</b></summary><br>Not at the moment. Chat Bridge is for Windows.</details>
